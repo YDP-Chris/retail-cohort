@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Chart styles */
+.chart-container {
+  @apply bg-white rounded-lg shadow-sm border p-4;
+}
+
+.heatmap-cell {
+  stroke: white;
+  stroke-width: 1;
+}
+
+.heatmap-cell:hover {
+  stroke: #374151;
+  stroke-width: 2;
+}
+
+.chart-tooltip {
+  @apply absolute bg-gray-900 text-white text-sm px-2 py-1 rounded pointer-events-none z-10;
+}
